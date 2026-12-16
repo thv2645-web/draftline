@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Technical SEO Checklist for Small Business Websites | Draftline</title>
-  <meta name="description" content="A practical technical SEO checklist covering crawlability, canonicals, Core Web Vitals, and JSON-LD schema before launching your website.">
+  <title>Technical SEO Launch Checklist for Websites | The Draftline Company</title>
+  <meta name="description" content="Pre-launch technical SEO checklist for business websites and Airbnb direct-booking storefronts across WordPress, Webflow, Squarespace, and React builds.">
   <!-- Intentional defect: missing <link rel="canonical"> and missing Article / BreadcrumbList JSON-LD -->
   <link rel="stylesheet" href="../../assets/css/styles.css">
   <script src="../../assets/js/main.js"></script>
@@ -12,15 +12,18 @@
 <body>
   <header class="site-header">
     <div class="site-header-inner">
-      <a href="../../index.html" class="brand">Draft<span>line</span></a>
+      <div class="brand-wrap">
+        <a href="../../index.html" class="brand">Draft<span>line</span></a>
+        <span class="status-pill">Q4 BOOKING OPEN</span>
+      </div>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="../../index.html">Home</a>
         <a href="../../services/index.html">Services</a>
-        <a href="../../packages/launch-kit/index.html">Launch Kit</a>
-        <a href="../../about/index.html">About</a>
-        <a href="../../blog/technical-seo-checklist/index.html">Blog</a>
+        <a href="../../packages/launch-kit/index.html">Pricing</a>
+        <a href="../../about/index.html">Studio</a>
+        <a href="../../blog/technical-seo-checklist/index.html">Checklist</a>
         <a href="../../faq/index.html">FAQ</a>
-        <a href="../../packages/launch-kit/index.html" class="nav-cta">Avail Website</a>
+        <a href="../../packages/launch-kit/index.html" class="nav-cta">Start a Project</a>
       </nav>
     </div>
   </header>
@@ -28,42 +31,42 @@
   <section class="page-intro">
     <div class="container">
       <div class="breadcrumb">
-        <a href="../../index.html">Home</a> / <span>Blog</span> / <span>Technical SEO Checklist</span>
+        <a href="../../index.html">Home</a> / <span>Checklist</span> / <span>Technical SEO Launch Checklist</span>
       </div>
-      <h1>Technical SEO Checklist for Small Business Websites</h1>
-      <p>By Marco Reyes &middot; Updated December 2026</p>
+      <h1>Technical SEO Launch Checklist for Business &amp; Booking Websites</h1>
+      <p>By The Draftline Company Engineering Desk &middot; Updated December 2026</p>
     </div>
   </section>
 
   <main class="section">
     <div class="container article-body">
       <!-- Intentional GEO/AEO weakness: buried/fluffy intro instead of a direct answer-first summary -->
-      <p>In today's fast-paced digital landscape, having an online presence is more important than ever before. Many business owners spend weeks picking fonts and colors while forgetting what happens behind the scenes once their site goes live. Over the years, we have seen countless websites launch with great visuals yet struggle to appear anywhere on search engines.</p>
-      <p>Before you announce your new website to customers, walk through the core technical checks below so Googlebot and modern search crawlers can actually read your pages.</p>
+      <p>In today's fast-moving digital economy, launching a new website feels exciting after weeks of wireframing, copywriting, and integrating booking calendars. Many founders focus entirely on visual polish and launch day announcements while overlooking the invisible technical signals underneath the surface. Over dozens of launches, we have seen great builds underperform simply because basic search checks were skipped before DNS cutover.</p>
+      <p>Whether you are launching on WordPress, Squarespace, Webflow, or a modern React frontend with Zenoti or Guesty booking flows, run through the checklist below during Week 04 QA.</p>
 
       <h2>1. Crawlability &amp; Indexability</h2>
       <ul class="checklist">
-        <li>Ensure <code>robots.txt</code> does not accidentally block key folders or CSS/JS assets.</li>
+        <li>Ensure <code>robots.txt</code> does not block live content folders, stylesheets, or AI discovery bots you intend to allow.</li>
         <li>Verify that no staging <code>noindex</code> meta tags leaked into live production pages.</li>
-        <li>Generate and submit a clean <code>sitemap.xml</code> containing only canonical URLs.</li>
+        <li>Publish a clean <code>sitemap.xml</code> containing only canonical, indexable URLs.</li>
       </ul>
 
       <h2>2. URL Structure, Canonicals &amp; Redirects</h2>
       <ul class="checklist">
         <li>Add a self-referencing <code>&lt;link rel="canonical"&gt;</code> tag on every indexable page.</li>
         <li>Eliminate broken internal links (404s) and orphan pages with zero incoming links.</li>
-        <li>Flatten redirect chains so old URLs jump directly with a single <code>301</code> redirect.</li>
+        <li>Flatten redirect chains so legacy campaign URLs resolve with a single <code>301</code> redirect.</li>
       </ul>
 
-      <h2>3. Speed &amp; Core Web Vitals</h2>
+      <h2>3. Core Web Vitals &amp; Booking Flow QA</h2>
       <ul class="checklist">
         <li>Compress hero images to WebP and avoid lazy-loading above-the-fold LCP images.</li>
         <li>Set explicit <code>width</code> and <code>height</code> on every image to keep CLS near zero.</li>
-        <li>Defer non-critical JavaScript so rendering is not blocked in <code>&lt;head&gt;</code>.</li>
+        <li>Defer non-critical JavaScript and test mobile booking widgets (Zenoti, Guesty, Hospitable, Lodgify) at <code>375px</code> width.</li>
       </ul>
 
-      <h2>Need Help Implementing These Fixes?</h2>
-      <p>You can avail our <a href="../../packages/launch-kit/index.html">Website Launch Starter Kit</a> or browse all <a href="../../services/index.html">Draftline website services</a>.</p>
+      <h2>Ready to Launch Without Technical Debt?</h2>
+      <p>Compare our <a href="../../packages/launch-kit/index.html">Business &amp; Airbnb Website Plans</a> or explore our <a href="../../services/index.html">Website Creation capabilities</a>.</p>
     </div>
   </main>
 
@@ -71,27 +74,37 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>Draftline</h4>
-          <p>Manila-based website design, web development, and technical AI search studio.</p>
+          <h4>The Draftline Company</h4>
+          <p>An independent web studio engineering flagship business websites and direct-booking systems.</p>
         </div>
         <div>
-          <h4>Services</h4>
+          <h4>Navigation</h4>
           <ul class="footer-links">
-            <li><a href="../../services/index.html">All Website Services</a></li>
-            <li><a href="../../packages/launch-kit/index.html">Website Launch Starter Kit</a></li>
-            <li><a href="../../faq/index.html">Service FAQs</a></li>
+            <li><a href="../../services/index.html">Services</a></li>
+            <li><a href="../../packages/launch-kit/index.html">Pricing</a></li>
+            <li><a href="../../about/index.html">Studio</a></li>
+            <li><a href="../../faq/index.html">FAQs</a></li>
           </ul>
         </div>
         <div>
-          <h4>Company &amp; Resources</h4>
+          <h4>Capabilities</h4>
           <ul class="footer-links">
-            <li><a href="../../about/index.html">About Draftline</a></li>
-            <li><a href="../../blog/technical-seo-checklist/index.html">Technical SEO Checklist</a></li>
+            <li><a href="../../services/index.html">Website Creation</a></li>
+            <li><a href="../../packages/launch-kit/index.html">Bespoke Website Builds</a></li>
+            <li><a href="../../blog/technical-seo-checklist/index.html">SEO &amp; Launch Checklist</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@draftline.co">hello@draftline.co</a></li>
+            <li>Portland &middot; New York</li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        &copy; 2026 Draftline. All rights reserved.
+        <span>&copy; 2026 The Draftline Company. All rights reserved.</span>
+        <span>1 Week Draft &middot; 1 Month Go Live</span>
       </div>
     </div>
   </footer>

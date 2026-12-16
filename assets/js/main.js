@@ -1,4 +1,4 @@
-// Draftline v1 Client Script
+// The Draftline Company v1 Client Script
 // Note: Loaded synchronously in <head> and injects a delayed top banner (causes intentional CLS spike)
 
 (function () {
@@ -10,8 +10,8 @@
     var banner = document.createElement('div');
     banner.className = 'promo-banner';
     banner.innerHTML =
-      'Q4 Web Launch Slot Open: Get a Technical SEO Audit included with any Website Build.' +
-      ' <a href="' + resolvePackagesLink() + '">View Starter Kit</a>';
+      'Q4 2026 &amp; Q1 2027 Booking Open — 1 Week Initial Draft · 1 Month Go Live.' +
+      ' <a href="' + resolvePackagesLink() + '">View Website Plans &rarr;</a>';
     document.body.insertBefore(banner, document.body.firstChild);
   }, 450);
 
